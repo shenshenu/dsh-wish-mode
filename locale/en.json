@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wish Mode · Wish Compiler",
+    "description": "Turn “I wish…” into something buildable and verifiable. In any chat, type /wish <wish> to start. Wish replies default to very plain Chinese; inside an active wish, send /专业 for a precise, complete and rigorously structured professional reply with key jargon briefly explained on first use, or /大白话 to switch back. Both styles apply only to this wish mode; /wish status shows the current style and /wish off closes the mode and clears it. The model clarifies with 1–3 trade-off questions, writes a one-page wish spec with acceptance checks, routes and risks, then acts only after you confirm, verifies each acceptance item and gives a short retrospective. The Chinese shortcuts are supplied by the browser half; the fallback is /wish-style pro|plain. State lives in memory and is lost on reload or restart; questions depend on ask_user_question. The plugin makes no external requests, spends nothing, deletes no data and sends nothing on your behalf."
+  }
+}

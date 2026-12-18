@@ -1,0 +1,4 @@
+- insert:
+    - id: wish-mode
+      name: 'dsh-wish-mode'
+      config: {}

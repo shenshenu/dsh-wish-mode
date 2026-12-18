@@ -1,0 +1,56 @@
+{
+  "name": "dsh-wish-mode",
+  "version": "0.2.0",
+  "description": "许愿模式 / Wish Compiler for DeepSeek Harness — a free, open-source, prompt-guided six-step workflow with two switchable reply styles: very plain Chinese (/大白话, default) and professional (/专业). Clarify with trade-off questions, write a wish spec card, confirm, build in milestones with evidence, verify and review.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wish-compiler",
+    "wish-mode",
+    "specification",
+    "planning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shenshenu/dsh-wish-mode.git"
+  },
+  "homepage": "https://github.com/shenshenu/dsh-wish-mode#readme",
+  "bugs": {
+    "url": "https://github.com/shenshenu/dsh-wish-mode/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "test/*.mjs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/wish-mode.test.mjs test/style-switch.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-commands"]
+    }
+  }
+}
